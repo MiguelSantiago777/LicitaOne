@@ -1,0 +1,93 @@
+[
+ {
+  "id": "boas-vindas",
+  "section": "Comece por aqui",
+  "title": "Boas-vindas ao LicitaOne",
+  "description": "Como entrar, o painel, o menu e onde fica cada coisa.",
+  "seconds": 81
+ },
+ {
+  "id": "cadastro-licitacao",
+  "section": "Cadastros",
+  "title": "Cadastrar uma licitação",
+  "description": "Nova licitação, situação, órgão, valores e responsável.",
+  "seconds": 62
+ },
+ {
+  "id": "cadastro-orgaos",
+  "section": "Cadastros",
+  "title": "Órgãos e contatos",
+  "description": "Cadastrar prefeituras e secretarias e guardar os contatos de cada uma.",
+  "seconds": 44
+ },
+ {
+  "id": "cadastro-fornecedores",
+  "section": "Cadastros",
+  "title": "Fornecedores, produtos e nichos",
+  "description": "Cadastro de fornecedores, produtos por nicho e o menor preço de custo.",
+  "seconds": 63
+ },
+ {
+  "id": "cadastro-usuarios",
+  "section": "Cadastros",
+  "title": "Usuários e acessos",
+  "description": "Criar acessos, perfis de permissão e troca de senha.",
+  "seconds": 48
+ },
+ {
+  "id": "acompanhar-licitacao",
+  "section": "Funcionalidades",
+  "title": "Acompanhar uma licitação",
+  "description": "Abas da lista, filtros, ficha da licitação, mudança de etapa e histórico.",
+  "seconds": 80
+ },
+ {
+  "id": "contratos-pedidos",
+  "section": "Funcionalidades",
+  "title": "Contrato, itens e pedidos",
+  "description": "Itens do contrato, pedidos, saldo a pedir e importação da planilha.",
+  "seconds": 61
+ },
+ {
+  "id": "atas-caronas",
+  "section": "Funcionalidades",
+  "title": "Atas e caronas",
+  "description": "Atas de registro de preços, caronas, municípios sem ata e kit de carona.",
+  "seconds": 83
+ },
+ {
+  "id": "negociacoes-quadros",
+  "section": "Funcionalidades",
+  "title": "Negociações e quadros",
+  "description": "Funil de vendas em Kanban, etapas, tarefas e quadros livres da equipe.",
+  "seconds": 51
+ },
+ {
+  "id": "propostas",
+  "section": "Funcionalidades",
+  "title": "Propostas de preços",
+  "description": "Criar, preencher e baixar a proposta em PDF no papel timbrado.",
+  "seconds": 52
+ },
+ {
+  "id": "tarefas-alertas",
+  "section": "Funcionalidades",
+  "title": "Tarefas e alertas",
+  "description": "Tarefas da equipe, alertas automáticos e rascunhos de e-mail ao órgão.",
+  "seconds": 63
+ },
+ {
+  "id": "relatorios",
+  "section": "Funcionalidades",
+  "title": "Relatórios",
+  "description": "Pedidos, contratos, licitações vencidas e caronas por mês, órgão e município.",
+  "seconds": 39
+ },
+ {
+  "id": "inteligencia-artificial",
+  "section": "Funcionalidades",
+  "title": "Recursos com IA",
+  "description": "Perguntar ao LicitaOne, follow-up, leitura de pedidos e kit de carona.",
+  "seconds": 74
+ }
+]

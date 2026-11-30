@@ -106,3 +106,10 @@ O usuário autorizou seguir sem esperar o cliente. Assumimos o seguinte; tudo po
 - Quebras por mês e ano, órgão, tipo e município/UF.
 - Exportação em PDF com os gráficos.
 - Todos os perfis veem os relatórios.
+
+### Manuais em vídeo (30/11/2026)
+- Pedido do usuário: uma aba de manuais com vídeos explicando cada parte do sistema, no mesmo esquema do TramitAI, separados em boas-vindas, cadastros e funcionalidades.
+- Treze vídeos curtos em três grupos: *Comece por aqui* (boas-vindas), *Cadastros* (licitação, órgãos, fornecedores e produtos, usuários) e *Funcionalidades* (acompanhar licitação, contrato e pedidos, atas e caronas, negociações e quadros, propostas, tarefas e alertas, relatórios, recursos com IA).
+- Os vídeos ficam no próprio frontend (`public/videos/manuais`), sem backend: a tela lê o `manuais.json`. Todos os perfis veem a aba.
+- Telas gravadas de uma pilha separada com os dados de exemplo; narração com voz neural da Microsoft (só o roteiro vai ao serviço). Como refazer: [midia/video/README.md](../midia/video/README.md).
+- Os recursos de IA ficam num vídeo só, o último: se a chave da IA não estiver configurada no servidor, os botões não aparecem, e os outros vídeos continuam valendo.

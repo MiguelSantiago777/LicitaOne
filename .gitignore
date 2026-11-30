@@ -11,3 +11,8 @@ node_modules/
 # Arquivos gravados pelo FileStorage local (planilhas importadas, relatórios)
 backend/data/
 backups/
+
+# Vídeos dos manuais: só o resultado final vai para frontend/public/videos/manuais
+midia/video/out/
+midia/video/work/
+midia/video/__pycache__/

@@ -96,6 +96,10 @@ export class Shell {
           { path: '/importacao', label: 'Importação', icon: 'imports' },
         ],
       },
+      {
+        label: 'Ajuda',
+        items: [{ path: '/manuais', label: 'Manuais', icon: 'book' }],
+      },
     ];
     if (this.session.user()?.role === 'ADMIN') {
       groups.push({

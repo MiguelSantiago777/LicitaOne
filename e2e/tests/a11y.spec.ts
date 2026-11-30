@@ -47,6 +47,7 @@ const pages: { path: string; heading: string }[] = [
   { path: '/relatorios?numero=LICITACOES', heading: 'Relatórios' },
   { path: '/importacao', heading: 'Importação' },
   { path: '/usuarios', heading: 'Usuários' },
+  { path: '/manuais', heading: 'Manuais' },
 ];
 
 test('login sem violações de acessibilidade', async ({ page }) => {

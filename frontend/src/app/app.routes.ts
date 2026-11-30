@@ -106,6 +106,11 @@ export const routes: Routes = [
         loadComponent: () => import('./features/imports/imports.page').then((m) => m.ImportsPage),
       },
       {
+        path: 'manuais',
+        title: 'Manuais · LicitaOne',
+        loadComponent: () => import('./features/manuals/manuals.page').then((m) => m.ManualsPage),
+      },
+      {
         path: 'usuarios',
         canMatch: [adminGuard],
         title: 'Usuários · LicitaOne',
